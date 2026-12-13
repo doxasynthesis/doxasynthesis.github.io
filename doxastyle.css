@@ -1,0 +1,111 @@
+body {
+    font-family: Garamond;
+    margin: 0;
+    padding: 0;
+    background-color: #242424;
+    color: #333;
+	min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #141414;
+    color: white;
+    text-align: left;
+
+    display: flex;
+    align-items: left;
+
+    padding: 10px 30px;
+    gap: 20px;
+}
+
+header img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.header-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+
+.header-text h1 {
+    margin: 10px;
+	margin-bottom: 0px;
+    font-size: 35px;
+}
+
+.header-text p {
+    margin: 10px;
+    font-size: 20px;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 25px;
+
+    margin-left: auto;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+}
+
+nav a:hover {
+    color: #aaaaaa;
+}
+
+
+section {
+    background-color: #191919;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 10px;
+	color: white;
+}
+
+.section-text h2 {
+    margin: 0px;
+    font-size: 30px;
+}
+
+.section-text h1 {
+    font-size: 28px;
+}
+
+.section-text p{
+	font-size: 24px;
+}
+
+.page {
+    display: none;
+    padding: 30px;
+	min-height: 52vh;
+}
+
+
+.page:target {
+    display: block;
+}
+
+
+body:not(:has(.page:target)) #project {
+    display: block;
+}
+
+
+footer {
+    background-color: #141414;
+    color: white;
+    text-align: center;
+    padding: 2px;
+	margin-top: auto;
+}
